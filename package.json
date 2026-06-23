@@ -1,0 +1,13 @@
+{
+  "name": "saihm-token-benchmark",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible, offline benchmark of context-token reduction from SAIHM memory vs naive full-transcript resend.",
+  "bin": { "saihm-token-benchmark": "benchmark.mjs" },
+  "scripts": { "start": "node benchmark.mjs", "bench": "node benchmark.mjs" },
+  "license": "Apache-2.0",
+  "author": "SAIHM",
+  "engines": { "node": ">=20" },
+  "dependencies": { "gpt-tokenizer": "^2.0.0" }
+}
