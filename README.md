@@ -39,7 +39,7 @@ Each turn of an agent loop is a separate model call that re-sends context. We su
 
 ```bash
 node benchmark.mjs --file your-session.json    # same schema as scenario.json
-node benchmark.mjs --recall-cap 8              # change how many cells are recalled per turn
+node benchmark.mjs --recall-cap 4              # change how many cells are recalled per turn
 ```
 
 ## Why it matters
