@@ -48,6 +48,16 @@ In real agentic loops the dominant cost is re-feeding context every call — the
 
 SAIHM is that memory layer: persistent across sessions, portable across models, and erasable by destroying the key. See the runnable demos at https://citw2.github.io/saihm-demos/ and join at https://saihm.coti.global/join.
 
+## Part of SAIHM
+
+This benchmark measures the memory layer shipped in these packages:
+
+- [@saihm/mcp-server-pro](https://github.com/SAIHM-Admin/saihm-mcp-server-pro) — the production sealing client ([npm](https://www.npmjs.com/package/@saihm/mcp-server-pro)).
+- [@saihm/client-pro](https://github.com/SAIHM-Admin/saihm-client-pro) — post-quantum client crypto ([npm](https://www.npmjs.com/package/@saihm/client-pro)).
+- [@saihm/mcp-server](https://github.com/SAIHM-Admin/saihm-mcp) — the open MCP thin-client ([npm](https://www.npmjs.com/package/@saihm/mcp-server)).
+
+Runnable demos: https://citw2.github.io/saihm-demos/ · Join the protocol: https://saihm.coti.global/join
+
 ## License
 
-Apache-2.0.
+Apache-2.0 © SAIHM
