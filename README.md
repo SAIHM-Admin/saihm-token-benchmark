@@ -50,7 +50,7 @@ Output includes a **per-step breakdown** — context tokens before and after mem
 
 In real agentic loops the dominant cost is re-feeding context every call — the reason long Claude Code / Cursor / agent sessions get expensive and eventually overflow the window. A sovereign memory layer turns that quadratic resend into a bounded recall.
 
-SAIHM is that memory layer: persistent across sessions, portable across models, and erasable by destroying the key. See the runnable demos at https://citw2.github.io/saihm-demos/ and join at https://saihm.coti.global/join.
+SAIHM is that memory layer: persistent across sessions, portable across models, and erasable by destroying the key. See the runnable demos at https://saihm-admin.github.io/saihm-demos/ and join at https://saihm.net/join.
 
 ## Part of SAIHM
 
@@ -60,7 +60,7 @@ This benchmark measures the memory layer shipped in these packages:
 - [@saihm/client-pro](https://github.com/SAIHM-Admin/saihm-client-pro) — post-quantum client crypto ([npm](https://www.npmjs.com/package/@saihm/client-pro)).
 - [@saihm/mcp-server](https://github.com/SAIHM-Admin/saihm-mcp) — the open MCP thin-client ([npm](https://www.npmjs.com/package/@saihm/mcp-server)).
 
-Runnable demos: https://citw2.github.io/saihm-demos/ · Join the protocol: https://saihm.coti.global/join
+Runnable demos: https://saihm-admin.github.io/saihm-demos/ · Join the protocol: https://saihm.net/join
 
 ## License
 
